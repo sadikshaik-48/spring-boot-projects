@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: demomdecfiv
+
+  datasource:
+    url: jdbc:sqlserver://localhost:1433;databasename=multimodel;encrypt=true;trustServerCertificate=true
+    username: sa
+    password: Sadik.48
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
